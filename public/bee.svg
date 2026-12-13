@@ -1,0 +1,5 @@
+<svg viewBox="0 0 80 72" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#412a14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<g id="wing"><path d="M37 28C28 16 5 4 3 19S20 37 36 32C4 46 21 62 36 37M4 17L35 30 14 31M18 24l-4-9M22 45l11-10M38 14Q36 5 30 5"/><circle cx="30" cy="5" r="1.4"/></g>
+<use href="#wing" transform="translate(80) scale(-1 1)"/>
+<path fill="#e6a32b" d="M40 67C19 46 32 31 40 32S60 46 40 67Z"/>
+<g fill="#412a14"><circle cx="40" cy="18" r="6"/><ellipse cx="40" cy="31" rx="9" ry="10"/><path d="M30 44q10 4 20 0v4q-10 4-20 0ZM32 54q8 3 16 0l-2 4q-6 2-12 0Z"/></g></svg>

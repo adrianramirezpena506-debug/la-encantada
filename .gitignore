@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.png
+*.jpg
+La-Encantada.html
+
+La-Encantada.zip
+
+.env
+.env.*
+*.log
